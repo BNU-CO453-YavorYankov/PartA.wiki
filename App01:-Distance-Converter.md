@@ -33,14 +33,37 @@ The application should:
 ## Design: UML Class Diagram
 
 ## Testing: Screen Shots
-
+### Feet to metres
+![feet to metres](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App01/feet_to_metres.png)
+![feet to metres](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App01/feet_to_metres_2.png)
+### Feet to miles
+![feet to miles](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App01/feet_to_miles.png)
+![feet to miles](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App01/feet_to_miles_2.png)
+### Metres to feet
+![metres to feet](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App01/metres_to_feet.png)
+![metres to feet](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App01/metres_to_feet_2.png)
+### Metres to miles
+![metres to miles](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App01/metres_to_miles.png)
+![metres to miles](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App01/metres_to_miles_2.png)
+### Miles to feet
+![miles to feet](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App01/mile_to_feet.png)
+![miles to feet](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App01/mile_to_feet_2.png)
+### Miles to metres
+![miles to metres](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App01/mile_to_metres.png)
+![miles to metres](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App01/mile_to_metres_2.png)
+### Invalid distance, unit and number
+![invalid distance, unit and number](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App01/invalid_distance_unit_number.png)
 ## Unit Testing
+
 ![unit testing](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UnitTestingScreenshots/App01.png)
+
 ## Testing: Black Box
 
 ### Valid Data
 <hr>
-
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+| :-----: | ------------- | ------------ | --------------- | ------------- | -------- |
+| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok
 ### Invalid Data
 <hr>
 
