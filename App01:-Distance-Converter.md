@@ -87,3 +87,11 @@ The application should:
 | 03 | Invalid number   | choice = "miles" | Error Message | Invalid input!  | 
 
 ## Evaluation
+
+1. The app will throw an exception or print out an error message if the user chooses the same unit as the convert from. 
+2. After each conversion the app will ask the user if he would like to convert one more time.
+3. Keep the user history with all conversions.
+4. Add more units to the app.
+5. Simple GUI:
+    - On the app start a menu will appear with options convert, history and exit. 
+    - The user will navigate through the options with arrow keys on its keyboard.
