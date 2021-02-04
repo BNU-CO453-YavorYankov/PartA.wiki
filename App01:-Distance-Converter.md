@@ -61,10 +61,29 @@ The application should:
 
 ### Valid Data
 <hr>
+
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
-| :-----: | ------------- | ------------ | --------------- | ------------- | -------- |
-| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok
+| :---: | --- | --- | --- | --- | --- |
+| 01 | Feet to Metres | feet = 3.28084 | 1.0 | 1.00 | ok
+| 02 | Feet to Metres | feet = 6.56168 | 2.0 | 2.00 | ok
+| 03 | Feet to Miles  | feet = 5280    | 1.0 | 1.00 | ok
+| 04 | Feet to Miles  | feet = 10560   | 2.0 | 2.00 | ok
+| 05 | Metres to Feet | metres = 1.0   | 3.28084 | 3.28 | ok
+| 06 | Metres to Feet | metres = 2.0   | 6.56168 | 6.56 | ok
+| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1.00 | ok
+| 08 | Metres to Miles | metres = 3218.69 | 2.0 | 2.00 | ok
+| 09 | Miles to Feet | miles = 1.0 | 5280  | 5280.00  | ok
+| 10 | Miles to Feet | miles = 2.0 | 10560 | 10560.00 | ok
+| 11 | Miles to Metres | miles = 1.0 | 1609.35 | 1609.35 | ok
+| 12 | Miles to Metres | miles = 2.0 | 3218.69 | 3218.69 | ok
+
 ### Invalid Data
 <hr>
+
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+| :---: | --- | --- | --- | --- | --- |
+| 01 | Invalid distance | miles = 1.0m     | Error Message | Invalid input!  | 
+| 02 | Invalid unit     | choice = 55      | Error Message | Invalid choice! | 
+| 03 | Invalid number   | choice = "miles" | Error Message | Invalid input!  | 
 
 ## Evaluation
