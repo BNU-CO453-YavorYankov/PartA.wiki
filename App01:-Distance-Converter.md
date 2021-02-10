@@ -31,6 +31,8 @@ The application should:
 ![Stage 3](https://github.com/BNU-CO453/ConsoleApps15/raw/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
 
 ## Design: UML Class Diagram
+![UML class diagram](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UMLDiagrams/App01/UML.png)
+
 
 ## Testing: Screen Shots
 ### Feet to metres
