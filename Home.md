@@ -10,7 +10,7 @@
 ## CO453 Lesson: Fri 11:30 Nick
 ## Course Work Assessment Part A
 1. [App01: Distance Converter](https://github.com/BNU-CO453-YavorYankov/PartA/wiki/App01:-Distance-Converter)
-2. [App02: BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/wiki/App02:-BMI-Calculator)
+2. [App02: BMI Calculator](https://github.com/BNU-CO453-YavorYankov/PartA/wiki/App02:-BMI-Calculator)
 3.
 4.
 5. 
