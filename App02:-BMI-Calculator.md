@@ -34,15 +34,38 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ![activity diagram](https://github.com/BNU-CO453/ConsoleApps15/raw/master/ConsoleAppProject/Images/App02_ActivityDiagram.jpg)
 
 ### UML Class Diagram
-
+[![uml diagram](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UMLDiagrams/App02/Screenshot_1.png)](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UMLDiagrams/App02/Screenshot_1.png)
 ## Testing
 ### Console Screenshots
-
+![screenshot](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App02/Screenshot_1.png)
+![screenshot](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App02/Screenshot_2.png)
+![screenshot](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App02/Screenshot_3.png)
 ### Web Screenshots
-
+![screenshot](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/WebSreenshots/App02/Screenshot_1.png)<br>
+![screenshot](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/WebSreenshots/App02/Screenshot_2.png)
+<br>
+![screenshot](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/WebSreenshots/App02/Screenshot_3.png)
+<br>
+![screenshot](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/WebSreenshots/App02/Screenshot_4.png)
+<br>
+![screenshot](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/WebSreenshots/App02/Screenshot_5.png)
+<br>
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/raw/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 
-### Black Box OR Unit Tests
+### Black Box
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+| :---: | --- | --- | --- | --- | --- |
+| 01 | Invalid units type | 3 | Error Message | Invalid choice |
+| 02 | Invalid input | wrong | Error Message | Invalid input |
+| 03 | Negative height | -2 | Error Message | Height cannot be less than zero! |
+
+### Unit Tests
+![unit testing](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UnitTestingScreenshots/App02_new.png)
 
 ## Evaluation
+1. Allow the user to send their weight status and BMI results to the GP.
+2. Recommendations for a healthy lifestyle.
+3. If the BMI is not in the normal weight group, provide advice on how to bring it to normal.
+4. List of any diet plans if the weight status is above normal
+5. Stories section of people who have had overweight or underweight and bring their weight status to normal. 
