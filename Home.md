@@ -11,6 +11,6 @@
 ## Course Work Assessment Part A
 1. [App01: Distance Converter](https://github.com/BNU-CO453-YavorYankov/PartA/wiki/App01:-Distance-Converter)
 2. [App02: BMI Calculator](https://github.com/BNU-CO453-YavorYankov/PartA/wiki/App02:-BMI-Calculator)
-3.
+3. [App03: Student Grades](https://github.com/BNU-CO453-YavorYankov/PartA/wiki/App03:-Student-Marks)
 4.
 5. 
