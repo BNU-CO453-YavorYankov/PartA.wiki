@@ -27,8 +27,42 @@ The first version of this application will allow a tutor to enter a single mark 
 ## Testing
 ### Console screenshots
 
+**From Menu to Student Grades app** <br>
+![MenuToStudentGrades](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App03/MenuToStudentGrades.png)
+
+**Add student command** <br>
+![AddStudent](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App03/AddStudent.png)
+
+**Add student mark command** <br>
+![AddMark](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App03/AddMark.png)
+
+**Mark all students command** <br>
+![MarkStudents](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App03/MarkAllStudents.png)
+
+**Print students command** <br>
+![PrintStudents](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App03/PrintStudents.png)
+
+**Mean command** <br>
+![Mean](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App03/Mean.png)
+
+**Grade profiles command** <br>
+![GradeProfiles](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App03/PrintGradeProfiles.png)
+
+**Print result command** <br>
+![result](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App03/PrintResult.png)
+
+**Help command** <br>
+![help](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App03/Help.png)
+
+### Web screenshots
+
 
 ### Unit testing screenshot
-
+![UnitTests](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UnitTestingScreenshots/App03.png)
 
 ## Evaluation
+1. Implemented Command Design Pattern
+2. Users can add students.
+3. Custom attribute that keeps the string representation of a given class
+4. Get the value of the custom attribute with reflection
+5. Database that stores all students
