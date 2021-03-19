@@ -22,8 +22,8 @@ The first version of this application will allow a tutor to enter a single mark 
 [![use-case](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UseCaseDiagrams/App03.png)](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UseCaseDiagrams/App03.png)
 
 ### UML: Class Diagram
-
-
+[![uml](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UMLDiagrams/App03/App03UML.png)](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UMLDiagrams/App03/App03UML.png)<br>
+[![uml](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UMLDiagrams/CommonUml.png)](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UMLDiagrams/CommonUml.png)
 ## Testing
 ### Console screenshots
 
@@ -55,8 +55,10 @@ The first version of this application will allow a tutor to enter a single mark 
 ![help](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App03/Help.png)
 
 ### Web screenshots
-
-
+![Index](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/WebSreenshots/App03/IndexPage.png)
+![Index](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/WebSreenshots/App03/AddStudentPage.png)
+![Index](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/WebSreenshots/App03/MeanPage.png)
+![Index](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/WebSreenshots/App03/GradeProfilesPage.png)
 ### Unit testing screenshot
 ![UnitTests](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UnitTestingScreenshots/App03.png)
 
