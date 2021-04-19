@@ -26,6 +26,18 @@ The user can:-
 
 ### UML: Use Case Diagram
 
+![Timeline](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UseCaseDiagrams/App04/Timeline.png)
+
+![RenderUserProfile](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UseCaseDiagrams/App04/RenderUserProfile.png)
+
+![LikeOrUnlikePost](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UseCaseDiagrams/App04/LikeOrUnlikePost.png)
+
+![FilterPostsByDate](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UseCaseDiagrams/App04/FilterPostsByDate.png)
+
+![CommentPost](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UseCaseDiagrams/App04/CommentPost.png)
+
+### UML: Class Diagram
+
 ![ModelsUmlClassDiagrams](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UMLDiagrams/App04/ModelsUmlClassDiagrams.png)
 
 ![ModelsUmlClassDiagrams](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UMLDiagrams/App04/ControllersUmlClassDiagrams.png)
@@ -33,8 +45,6 @@ The user can:-
 [![SERVICES](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UMLDiagrams/App04/ServicesUmlClassDiagram.png)](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UMLDiagrams/App04/ServicesUmlClassDiagram.png)
 
 ![DataUmlClassDiagrams](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UMLDiagrams/App04/DataUmlClassDiagram.png)
-
-### UML: Class Diagram
 
 ## Testing
 
