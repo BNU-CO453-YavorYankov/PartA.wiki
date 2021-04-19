@@ -26,7 +26,13 @@ The user can:-
 
 ### UML: Use Case Diagram
 
+![ModelsUmlClassDiagrams](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UMLDiagrams/App04/ModelsUmlClassDiagrams.png)
 
+![ModelsUmlClassDiagrams](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UMLDiagrams/App04/ControllersUmlClassDiagrams.png)
+
+[![SERVICES](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UMLDiagrams/App04/ServicesUmlClassDiagram.png)](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UMLDiagrams/App04/ServicesUmlClassDiagram.png)
+
+![DataUmlClassDiagrams](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UMLDiagrams/App04/DataUmlClassDiagram.png)
 
 ### UML: Class Diagram
 
