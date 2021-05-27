@@ -50,7 +50,6 @@ The game was developed by ASP.NET Core Blazor.
 <br/>
 
 ## Evaluation
-Improvements:
 1. Whenever the user clicks on the play again button, the 'Home' page form will remain the same name he inputted at the beginning of the first game.
 2. The game stores player`s name and result, at the end of each game. The latest game data is stored in an XML file.
 3. Responsive UI using a Grid system.
