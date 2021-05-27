@@ -25,6 +25,30 @@ The game was developed by ASP.NET Core Blazor.
 ## Game Testing
 ### Screenshots
 
+**Home page**
+![home](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App05/home.png)
+<br/>
+**Player choice page**
+![choice](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App05/player_choice.png)
+<br/>
+**Round result page**
+![choice](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App05/round_1.png)
+<br/>
+![choice](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App05/round_2.png)
+<br/>
+**Defeat**
+![choice](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App05/defeat.png)
+<br/>
+**Draw**
+![choice](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App05/draw.png)
+<br/>
+**Win**
+![choice](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App05/win.png)
+<br/>
+**Leaderboard**
+![choice](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/TestingScreenshots/App05/leaderboard.png)
+<br/>
+
 ## Evaluation
 Improvements:
 1. Whenever the user clicks on the play again button, the 'Home' page form will remain the same name he inputted at the beginning of the first game.
