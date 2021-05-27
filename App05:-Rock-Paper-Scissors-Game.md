@@ -22,6 +22,10 @@ The game was developed by ASP.NET Core Blazor.
 
 ## Game Class Diagram
 
+[![services](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UMLDiagrams/App05/services.png)](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UMLDiagrams/App05/services.png)
+<br/>
+[![pages](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UMLDiagrams/App05/pages.png)](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UMLDiagrams/App05/pages.png)
+<br/>
 ## Game Testing
 ### Screenshots
 
