@@ -32,4 +32,4 @@ Improvements:
 3. Responsive UI using a Grid system.
 4. Implementation of ASP.NET Core Blazor Dependency Injection <br/>
 Limitations:
-5. The game can be played on one computer. In other words, if two players version has been developed it would be not attractive and fun to play due to players can cheat as they see opponent choice.
+1. The game can be played on one computer. In other words, if two players version has been developed it would be not attractive and fun to play due to players can cheat as they see opponent choice.
