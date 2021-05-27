@@ -1,0 +1,35 @@
+## Description
+Rock paper scissors is a hand game usually played between two people, in which each player simultaneously forms one of three shapes with an outstretched hand. These shapes are "rock", "paper", and "scissors".
+<br/>
+The game was developed with Blazor.
+
+## Features
+1. Display a suitable application heading
+2. Allow the player to enter their name and how many rounds make up one game
+3. Let the player select between Rock, Paper and Scissors
+4. Randomly selects between Rock, Paper and Scissors
+5. Update the game score at the end of each round.
+6. Display who the winner is at the end of a game.
+7. Ask the player at the end of a game if they want to play again.
+8. Restart the game if required.
+
+## Advanced Features
+1. Players leaderboard with highest scores
+
+## Game Use Case Diagram
+
+## Use Case Descriptions
+
+## Game Class Diagram
+
+## Game Testing
+### Screenshots
+
+## Evaluation
+Improvements:
+1. Whenever the user clicks on the play again button, the 'Home' page form will remain the same name he inputted at the beginning of the first game.
+2. The game stores player`s name and result, at the end of each game. The latest game data is stored in an XML file.
+3. Responsive UI using a Grid system.
+4. Implementation of ASP.NET Core Blazor Dependency Injection
+Limitations:
+5. The game can be played on one computer. In other words, if two players version has been developed it would be not attractive and fun to play due to players can cheat as they see opponent choice.
