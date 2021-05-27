@@ -30,7 +30,6 @@ Improvements:
 1. Whenever the user clicks on the play again button, the 'Home' page form will remain the same name he inputted at the beginning of the first game.
 2. The game stores player`s name and result, at the end of each game. The latest game data is stored in an XML file.
 3. Responsive UI using a Grid system.
-4. Implementation of ASP.NET Core Blazor Dependency Injection
-<br/>
+4. Implementation of ASP.NET Core Blazor Dependency Injection <br/>
 Limitations:
 5. The game can be played on one computer. In other words, if two players version has been developed it would be not attractive and fun to play due to players can cheat as they see opponent choice.
