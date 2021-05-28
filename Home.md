@@ -13,4 +13,4 @@
 2. [App02: BMI Calculator](https://github.com/BNU-CO453-YavorYankov/PartA/wiki/App02:-BMI-Calculator)
 3. [App03: Student Grades](https://github.com/BNU-CO453-YavorYankov/PartA/wiki/App03:-Student-Marks)
 4. [App04: Social Network](https://github.com/BNU-CO453-YavorYankov/PartA/wiki/App04:-Social-Network)
-5. 
+5. [App05: Rock Paper Scissors Game](https://github.com/BNU-CO453-YavorYankov/PartA/wiki/App05:-Rock-Paper-Scissors-Game)
