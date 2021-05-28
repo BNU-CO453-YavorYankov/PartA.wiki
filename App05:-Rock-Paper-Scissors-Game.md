@@ -18,7 +18,11 @@ The game was developed with ASP.NET Core Blazor.
 
 ## Game Use Case Diagram
 
+![use-case](https://github.com/BNU-CO453-YavorYankov/PartA/blob/master/UseCaseDiagrams/App05.png)
+
 ## Use Case Descriptions
+
+The starting point of the game is the Home page. On this page, the user should fill in its name and select how many rounds form one game. After clicking on the play button, it will be redirected to the Player Choice page where he should choose between Rock, Paper and Scissors. For example, if he chooses rock then the game will show up his choice and robot`s choice on the Round Result page. This process will loop until all rounds are not ended. At the end of the last round, the game will not show the Round Result page but it will render the Game Result page where it displays the winner if there is so.
 
 ## Game Class Diagram
 
